@@ -1,7 +1,7 @@
 ---
 title: 'AotD: *Grand Encounter: 2° East / 3° West*'
-date: 2025-03-20
-permalink: /posts/2025/03/john-lewis-grand-encounter/
+date: 2035-03-20
+permalink: /posts/2035/03/john-lewis-grand-encounter/
 tags:
   - music
   - jazz

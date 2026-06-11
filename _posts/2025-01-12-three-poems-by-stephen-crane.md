@@ -1,7 +1,7 @@
 ---
 title: 'Translations: Three Poems by Stephen Crane'
-date: 2025-01-12
-permalink: /posts/2025/01/three-poems-by-stephen-crane/
+date: 2035-01-12
+permalink: /posts/2035/01/three-poems-by-stephen-crane/
 tags:
   - latin
   - translation

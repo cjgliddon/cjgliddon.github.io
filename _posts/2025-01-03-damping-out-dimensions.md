@@ -1,7 +1,7 @@
 ---
 title: 'Problem of the day: damping out dimensions'
-date: 2025-01-03
-permalink: /posts/2025/01/damping-out-dimensions/
+date: 2035-01-03
+permalink: /posts/2035/01/damping-out-dimensions/
 tags:
   - problem of the day
   - nonlinear dynamics
