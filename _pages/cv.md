@@ -9,4 +9,4 @@ redirect_from:
 
 {% include base_path %}
 
-A link to my current (as of December 2024) CV may be found [here.](https://cjgliddon.github.io/files/cgliddon_cv_2024-12.pdf)
+A link to my current (as of December 2026) CV may be found [here.](https://cjgliddon.github.io/files/cgliddon_cv_2026-12.pdf)
